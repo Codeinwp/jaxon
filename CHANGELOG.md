@@ -1,3 +1,8 @@
+##### [Version 1.0.16](https://github.com/Codeinwp/jaxon/compare/v1.0.15...v1.0.16) (2026-12-21)
+
+- Fixed the FSE Design Pack notice not appearing after inserting patterns
+- Updated dependencies
+
 ##### [Version 1.0.15](https://github.com/Codeinwp/jaxon/compare/v1.0.14...v1.0.15) (2026-12-02)
 
 - Updated dependencies
